@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref, onMounted, onBeforeUnmount } from 'vue';
 import { shortcutData, type Lang } from './data';
-import { Globe, Check, ChevronDown } from 'lucide-vue-next';
+import { Globe, Check, ChevronDown, Github } from 'lucide-vue-next';
 import { Motion, AnimatePresence } from 'motion-v';
 import SectionBlock from './SectionBlock.vue';
 
@@ -90,7 +90,17 @@ onBeforeUnmount(() => {
           </div>
         </div>
 
-        <div class="flex self-center">
+        <div class="flex self-center items-center gap-3">
+          <a
+            href="https://github.com/leoyim/VS-Code-ShortCut-Keys-Online"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex items-center justify-center w-9 h-9 rounded-full bg-gray-50 hover:bg-white border border-gray-200 hover:border-gray-300 text-gray-600 hover:text-gray-900 transition-all shadow-sm hover:shadow"
+            title="GitHub"
+          >
+            <Github class="w-[18px] h-[18px]" />
+          </a>
+
           <!-- Language Switcher -->
           <div class="relative" ref="switcherRef">
             <button

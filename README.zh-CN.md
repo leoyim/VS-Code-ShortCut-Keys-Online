@@ -63,7 +63,7 @@ src/
 ```
 
 ## 使用方法
-![](images\vs-code-shortcut-keys-cn.jpeg)
+![](images/vs-code-shortcut-keys-cn.jpeg)
 
 ## 许可证
 

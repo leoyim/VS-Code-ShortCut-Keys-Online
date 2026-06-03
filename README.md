@@ -63,7 +63,7 @@ src/
 ```
 
 ## Shortcut Reference
-![](images\vs-code-shortcut-keys-en.jpeg)
+![](images/vs-code-shortcut-keys-en.jpeg)
 
 ## License
 
