@@ -1,0 +1,6 @@
+{
+  "name": "VS Code 快捷键中文速查表",
+  "description": "Visual Studio Code Keyboard Shortcuts Cheat Sheet, perfectly translated to Chinese while retaining the original three-column PDF layout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
